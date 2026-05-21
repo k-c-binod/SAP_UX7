@@ -1,0 +1,330 @@
+<!-- <mvc:View
+    controllerName="demo.pro.project8.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <VBox class="sapUiSmallMargin" width="20rem">
+
+        <Title text="Uppercase Input" class="sapUiSmallMarginBottom"/>
+
+        <Input
+            id="inputField"
+            value="{/inputText}"
+            liveChange="onLiveChange"
+            placeholder="Type here..." />
+
+    </VBox>
+</mvc:View> -->
+
+<!-- for hide and show password -->
+
+<!-- <mvc:View
+    controllerName="demo.pro.project8.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <VBox class="sapUiSmallMargin" width="20rem">
+        <Title text="Password Show/Hide Toggle" class="sapUiSmallMarginBottom" />
+
+        <Input
+            id="passwordInput"
+            value="{/password}"
+            type="{/inputType}"
+            placeholder="Enter password" />
+
+        <Button
+            text="{/buttonText}"
+            type="Emphasized"
+            press="onTogglePassword"
+            class="sapUiSmallMarginTop" />
+    </VBox>
+</mvc:View> -->
+
+<!-- options -->
+
+<!-- <mvc:View
+    controllerName="demo.pro.project8.controller.App"
+    xmlns:core="sap.ui.core"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <VBox class="sapUiSmallMargin" width="20rem">
+
+        <Title text="Static Dropdown (Select)" class="sapUiSmallMarginBottom"/>
+
+        <Select
+            id="staticSelect"
+            change="onSelectionChange">
+
+            <items>
+                <core:Item key="1" text="Option 1"/>
+                <core:Item key="2" text="Option 2"/>
+                <core:Item key="3" text="Option 3"/>
+            </items>
+
+        </Select>
+
+    </VBox>
+</mvc:View> -->
+
+
+<!-- <mvc:View
+    controllerName="demo.pro.project8.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:core="sap.ui.core">
+
+    <VBox class="sapUiSmallMargin" width="20rem">
+        <Title text="Dropdown Bound to JSON Model" class="sapUiSmallMarginBottom" />
+
+        <Select
+            id="dynamicSelect"
+            selectedKey="{/selectedKey}"
+            items="{/dropdownItems}"
+            change="onSelectionChange">
+
+            <core:Item
+                key="{key}"
+                text="{text}" />
+        </Select>
+    </VBox>
+</mvc:View> -->
+<!-- <mvc:View
+    controllerName="demo.pro.project8.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <VBox class="sapUiSmallMargin" width="20rem">
+
+        <Title text="Checkbox Controls Visibility" class="sapUiSmallMarginBottom"/>
+
+        <CheckBox
+            text="Show Input Field"
+            selected="{/isVisible}"
+            select="onToggle" />
+
+        <Input
+            placeholder="I appear when checkbox is checked"
+            visible="{/isVisible}"
+            class="sapUiSmallMarginTop" />
+
+    </VBox>
+</mvc:View> -->
+
+
+<!-- <mvc:View
+    controllerName="demo.pro.project8.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <VBox class="sapUiSmallMargin" width="20rem">
+
+        <Title text="Required Field Validation" class="sapUiSmallMarginBottom"/>
+
+        <Input
+            id="nameInput"
+            value="{/name}"
+            liveChange="onLiveChange"
+            placeholder="Enter name" />
+
+    </VBox>
+</mvc:View> -->
+<!-- <mvc:View
+    controllerName="demo.pro.project8.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <VBox class="sapUiSmallMargin" width="20rem">
+
+        <Title text="ValueState Error Message" class="sapUiSmallMarginBottom"/>
+
+        <Input
+            id="inputField"
+            value="{/value}"
+            liveChange="onLiveChange"
+            placeholder="Enter at least 5 characters" />
+
+    </VBox>
+</mvc:View> -->
+<!-- <mvc:View
+    controllerName="demo.pro.project8.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <VBox class="sapUiSmallMargin" width="22rem">
+
+        <Title text="Multi-Field Validation" class="sapUiSmallMarginBottom" />
+
+        <Input
+            id="nameInput"
+            value="{/name}"
+            placeholder="Enter name"
+            class="sapUiSmallMarginBottom" />
+
+        <Input
+            id="emailInput"
+            value="{/email}"
+            placeholder="Enter email"
+            class="sapUiSmallMarginBottom" />
+
+        <Button
+            text="Validate"
+            type="Emphasized"
+            press="onValidate" />
+
+    </VBox>
+</mvc:View> -->
+
+<!-- <mvc:View
+    controllerName="demo.pro.project8.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+
+    <VBox class="sapUiSmallMargin" width="22rem">
+
+        <Title text="Reset Validation on Input Change" class="sapUiSmallMarginBottom" />
+
+        <Input
+            id="nameInput"
+            value="{/name}"
+            liveChange="onInputChange"
+            placeholder="Enter name"
+            class="sapUiSmallMarginBottom" />
+
+        <Input
+            id="emailInput"
+            value="{/email}"
+            liveChange="onInputChange"
+            placeholder="Enter email"
+            class="sapUiSmallMarginBottom" />
+
+        <Button
+            text="Validate"
+            type="Emphasized"
+            press="onValidate" />
+
+    </VBox>
+</mvc:View> -->
+
+<!-- <mvc:View
+    controllerName="demo.pro.project8.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <App id="myApp" xmlns="sap.m" xmlns:mvc="sap.ui.core.mvc" >
+    
+    <Page title="Busy Indicator on Button Click">
+        <content>
+            <VBox class="sapUiSmallMargin">
+                <Button
+                    id="busyBtn"
+                    text="Submit"
+                    press=".onPressBusyButton" />
+            </VBox>
+        </content>
+    </Page>
+    </App>
+</mvc:View> -->
+
+<!-- <mvc:View
+    controllerName="demo.pro.project8.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <App id="myApp" xmlns="sap.m" xmlns:mvc="sap.ui.core.mvc" >
+    <Page id="page1" title="Disable UI During Loading">
+        <content>
+            <VBox class="sapUiSmallMargin">
+                <Button
+                    text="Load Data"
+                    press=".onLoadData" />
+                    
+                <Input placeholder="Enter something" />
+                <Button text="Another Action" />
+            </VBox>
+        </content>
+    </Page>
+    </App>
+</mvc:View> -->
+
+<!-- <mvc:View
+    controllerName="demo.pro.project8.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    
+    <App id="myApp" xmlns="sap.m" xmlns:mvc="sap.ui.core.mvc" >
+    <Page title="Copy Text to Clipboard">
+        <content>
+            <VBox class="sapUiSmallMargin">
+                <Input
+                    id="inputText"
+                    placeholder="Enter text to copy" />
+
+                <Button
+                    text="Copy"
+                    press=".onCopyText" />
+            </VBox>
+        </content>
+    </Page>
+    </App>
+</mvc:View> -->
+
+<!-- <mvc:View
+    controllerName="demo.pro.project8.controller.App"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    
+    <App id="myApp" xmlns="sap.m" xmlns:mvc="sap.ui.core.mvc" >
+    <Page title="Currency Formatter">
+        <content>
+            <VBox class="sapUiSmallMargin">
+                <Text
+                    id="currencyText"
+                    text="Amount will appear here" />
+
+                <Button
+                    text="Show Amount"
+                    press=".onShowAmount" />
+            </VBox>
+        </content>
+    </Page>
+    </App>
+</mvc:View> -->
+
+
+<!-- -->
+
+<mvc:View
+controllerName="demo.pro.project8.controller.App"
+xmlns:mvc="sap.ui.core.mvc"
+xmlns="sap.m">
+<App id="myApp">
+<Page title="User Details Form">
+<content>
+<VBox class="sapUiSmallMargin" width="100%">
+<Input id="nameField" placeholder="Name" required="true" />
+<Input id="surnameField" placeholder="Surname" required="true" />
+<Input id="mobileField" placeholder="Mobile Number" required="true" />
+<Input id="emailField" placeholder="Email" required="true" type="Email" />
+<Select id="genderField" width="200px">
+<items>
+<core:Item key="M" text="Male" />
+<core:Item key="F" text="Female" />
+<core:Item key="O" text="Other" />
+</items>
+</Select>
+<TextArea id="addressField" placeholder="Address"  required="true"/> 
+<!-- growing="true" rows="3" -->
+<Select id="countryField" width="200px">
+<items>
+<core:Item key="US" text="United States"/>
+<core:Item key="IN" text="India"/>
+<core:Item key="UK" text="United Kingdom"/>
+<core:Item key="CA" text="Canada"/>
+</items>
+</Select>
+<Button text="Submit" press=".onSubmit" type="Emphasized"/>
+</VBox>
+</content>
+</Page>
+</App>
+</mvc:View>
+
